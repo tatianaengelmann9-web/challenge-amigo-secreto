@@ -25,4 +25,18 @@ function actualizarLista() {
         lista.appendChild(li);
     }
 }
+// 4. Función para sortear un amigo al azar
+function sortearAmigo() {
+    const resultado = document.getElementById('resultado');
+    resultado.innerHTML = ""; // Limpiar resultado anterior
 
+    if (amigos.length === 0) {
+        resultado.innerHTML = "<li>No hay amigos para sortear.</li>";
+        return;
+    }
+
+    const indiceAleatorio = Math.floor(Math.random() * amigos.length);
+    const amigoSorteado = amigos[indiceAleatorio];
+
+    resultado.innerHTML = `<li>El amigo sorteado es: <strong>${amigoSorteado}</strong></li>`;
+}
