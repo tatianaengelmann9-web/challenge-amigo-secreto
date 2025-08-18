@@ -14,4 +14,15 @@ function agregarAmigo() {
     input.value = ""; // Limpiar el campo de entrada
     actualizarLista(); // Actualizar la lista en pantalla
 }
+// 3. Función para mostrar la lista de amigos en el HTML
+function actualizarLista() {
+    const lista = document.getElementById('listaAmigos');
+    lista.innerHTML = ""; // Limpiar la lista antes de actualizar
+
+    for (let i = 0; i < amigos.length; i++) {
+        const li = document.createElement('li');
+        li.textContent = amigos[i];
+        lista.appendChild(li);
+    }
+}
 
