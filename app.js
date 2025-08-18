@@ -54,5 +54,5 @@ function sortearAmigo() {
     let amigoSorteado = amigos[indiceAleatorio];
     
     // Muestra el resultado
-    document.getElementById('resultado').innerHTML = El amigo sorteado es: ${amigoSorteado};
+    document.getElementById('resultado').innerHTML = `El amigo sorteado es: ${amigoSorteado}`;
 }
